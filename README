@@ -1,0 +1,16 @@
+#============================================================
+#  Directory tree (project root)
+#  ├─ cfg/
+#  │   └─ filelist.f   <- file list & configs
+#  ├─ rtl/             <- DUT sources
+#  ├─ env/             <- UVM environment
+#  ├─ seq/             <- UVM sequences
+#  ├─ tc/              <- UVM testcases (incl. base_test)
+#  └─ sim/             <- simulation artifacts
+#      ├─ Makefile     <- you are here (run make inside sim/)
+#      ├─ build/       <- compiled simv & compile logs
+#      ├─ logs/        <- per‑run outputs & run logs
+#      └─ cov/         <- coverage database
+#============================================================
+
+1.Please set $PRJ_ROOT to the root path of this project.
